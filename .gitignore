@@ -1,0 +1,25 @@
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+.npm
+frontend/dist/
+
+# Java / Maven / Backend
+target/
+backend/target/
+*.class
+*.jar
+*.war
+
+# IDEs & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
