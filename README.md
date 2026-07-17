@@ -10,6 +10,17 @@ A full-stack authentication system for an E-Commerce application built with **Sp
 - **Session Tracking**: Track active user sessions.
 - **Modern Responsive UI**: Built with React, Lucide icons, and modern CSS styling.
 
+## 📸 Application Screenshots
+
+### 🔑 Sign In Screen
+![Sign In Screen](docs/screenshots/login.png)
+
+### 📝 User Registration Screen
+![User Registration Screen](docs/screenshots/register.png)
+
+### 📊 Authenticated Dashboard Screen
+![User Dashboard Screen](docs/screenshots/dashboard.png)
+
 ## 📁 Project Structure
 
 ```
